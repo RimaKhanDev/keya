@@ -11,3 +11,11 @@
     line-height: 100px;
 
 }
+.two {
+    width: 100%;
+    height: 100px;
+    background-color: lightgreen;
+    text-align: center;
+    color: darkgreen;
+    line-height: 100px;
+}
